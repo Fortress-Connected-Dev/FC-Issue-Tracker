@@ -1,0 +1,163 @@
+name: Report a Steam Workshop issue
+description: Report an issue with a Steam Workshop item or using Workshop content in Fortress Connected.
+title: "[WORKSHOP] "
+labels:
+  - Type - Bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for problems with Steam Workshop content, including items that do not work as expected with Fortress Connected's Content Mounter.
+
+        Please link the exact Workshop item so the team can inspect the content you are reporting.
+
+  - type: input
+    id: workshop-url
+    attributes:
+      label: Steam Workshop Item URL
+      description: Provide a direct link to the specific Workshop item. Do not link only to a creator profile or Workshop collection.
+      placeholder: "https://steamcommunity.com/sharedfiles/filedetails/?id=..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      description: Which platform are you playing on?
+      options:
+        - Windows
+        - Linux (Native)
+        - Linux (Proton)
+    validations:
+      required: true
+
+  - type: input
+    id: game-version
+    attributes:
+      label: Game Version
+      description: Find the version on the Fortress Connected main menu and enter it exactly as displayed.
+      placeholder: Enter the version shown on the main menu
+    validations:
+      required: true
+
+  - type: input
+    id: operating-system
+    attributes:
+      label: Operating System
+      description: Provide the operating system name and its specific version or release. Please do not enter only "Windows" or "Linux".
+      placeholder: "e.g. Windows 11 24H2, Windows 10 22H2, Ubuntu 24.04 LTS, Linux Mint 22.2"
+    validations:
+      required: true
+
+  - type: input
+    id: proton-version
+    attributes:
+      label: Proton Version (Linux Proton only)
+      description: Only applies if you selected Linux (Proton). Leave this blank for Windows or Linux (Native), or if you do not know the Proton version.
+      placeholder: "e.g. GE-Proton10-32 (optional)"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: game-content
+    attributes:
+      label: Game / Content Environment
+      description: Select the game environment where you are trying to use the Workshop item.
+      multiple: false
+      options:
+        - Team Fortress 2
+        - Half-Life 2 (includes Episode One and Episode Two)
+        - "Entropy: Zero"
+        - "Entropy: Zero 2"
+        - Left 4 Dead 1/2
+        - "Half-Life 2: Deathmatch"
+    validations:
+      required: true
+
+  - type: input
+    id: affected-file
+    attributes:
+      label: Affected File Name (if applicable)
+      description: If a particular file inside the Workshop item is not working, provide its exact filename and relative path if known.
+      placeholder: "e.g. maps/example.bsp, materials/example/example.vmt"
+    validations:
+      required: false
+
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU
+      description: Provide the exact model of your graphics card.
+      placeholder: "e.g. NVIDIA GeForce RTX 3080 Ti, Intel UHD Graphics 770"
+    validations:
+      required: true
+
+  - type: input
+    id: cpu
+    attributes:
+      label: CPU
+      description: Provide the exact model of your processor.
+      placeholder: "e.g. AMD Ryzen 7 7800X3D, Intel Core i7-12700K"
+    validations:
+      required: true
+
+  - type: input
+    id: ram
+    attributes:
+      label: RAM
+      description: How much system memory (RAM) is installed?
+      placeholder: "e.g. 16 GB, 32 GB DDR5"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Explain what happens when you try to use the Workshop item. Include any error messages or unexpected behavior.
+      placeholder: Describe the problem you encountered with this item.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction-steps
+    attributes:
+      label: Steps to Reproduce
+      description: Provide clear, numbered steps explaining how to use the item and trigger the issue. Include the Content Mounter steps where applicable.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen when using this Workshop item?
+      placeholder: Describe what should have happened.
+    validations:
+      required: true
+
+  - type: upload
+    id: attachments
+    attributes:
+      label: Attachments
+      description: Add screenshots, videos, console output, or relevant log files if they help demonstrate the issue.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      description: Please confirm each item before submitting your report.
+      options:
+        - label: I have tested this on the latest available version of Fortress Connected.
+          required: true
+        - label: I have tested this without client-side mods enabled.
+          required: true
+        - label: I have searched existing issues and confirmed this issue has not already been reported.
+          required: true

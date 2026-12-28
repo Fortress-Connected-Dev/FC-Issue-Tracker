@@ -1,0 +1,170 @@
+name: Report a map issue
+description: Report a problem with a map in Fortress Connected.
+title: "[MAP] "
+labels:
+  - Type - Map
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for problems with a map, including map geometry, entities, triggers, spawns, navigation, or other map-specific behavior.
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      description: Which platform are you playing on?
+      options:
+        - Windows
+        - Linux (Native)
+        - Linux (Proton)
+    validations:
+      required: true
+
+  - type: input
+    id: game-version
+    attributes:
+      label: Game Version
+      description: Find the version on the Fortress Connected main menu and enter it exactly as displayed.
+      placeholder: Enter the version shown on the main menu
+    validations:
+      required: true
+
+  - type: input
+    id: operating-system
+    attributes:
+      label: Operating System
+      description: Provide the operating system name and its specific version or release.
+      placeholder: "e.g. Windows 11 24H2, Ubuntu 24.04 LTS"
+    validations:
+      required: true
+
+  - type: input
+    id: proton-version
+    attributes:
+      label: Proton Version (Linux Proton only)
+      description: Only applies if you selected Linux (Proton). Leave blank for other platforms or if unknown.
+      placeholder: "e.g. GE-Proton10-32 (optional)"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: game-content
+    attributes:
+      label: Game / Content Environment
+      description: Select the game environment in which the map issue occurs.
+      multiple: false
+      options:
+        - Team Fortress 2
+        - Half-Life 2 (includes Episode One and Episode Two)
+        - "Entropy: Zero"
+        - "Entropy: Zero 2"
+        - Left 4 Dead 1/2
+        - "Half-Life 2: Deathmatch"
+    validations:
+      required: true
+
+  - type: input
+    id: map-file-name
+    attributes:
+      label: Map Name / Filename
+      description: Provide the map name and exact filename, including the .bsp extension if possible.
+      placeholder: "e.g. cp_example.bsp"
+    validations:
+      required: true
+
+  - type: input
+    id: map-location
+    attributes:
+      label: Location on the Map (if applicable)
+      description: Identify the area, room, landmark, or coordinates where the issue occurs.
+      placeholder: Describe the location within the map
+    validations:
+      required: false
+
+  - type: input
+    id: player-class
+    attributes:
+      label: Player Class (if applicable)
+      description: If the issue depends on a particular player class, specify it.
+      placeholder: "e.g. Scout, Soldier, Pyro"
+    validations:
+      required: false
+
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU
+      description: Provide the exact model of your graphics card.
+      placeholder: "e.g. NVIDIA GeForce RTX 3080 Ti"
+    validations:
+      required: true
+
+  - type: input
+    id: cpu
+    attributes:
+      label: CPU
+      description: Provide the exact model of your processor.
+      placeholder: "e.g. AMD Ryzen 7 7800X3D"
+    validations:
+      required: true
+
+  - type: input
+    id: ram
+    attributes:
+      label: RAM
+      description: How much system memory (RAM) is installed?
+      placeholder: "e.g. 16 GB, 32 GB DDR5"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What is wrong with the map?
+      description: Describe the map issue and what you observed.
+      placeholder: Describe the problem with the map.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction-steps
+    attributes:
+      label: Steps to Reproduce
+      description: Provide clear, numbered steps to encounter the map issue.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected Behavior
+      description: What should have happened at this location or during this interaction?
+      placeholder: Describe what should have happened.
+    validations:
+      required: true
+
+  - type: upload
+    id: attachments
+    attributes:
+      label: Screenshots / Attachments
+      description: Screenshots or short videos showing the affected area are especially helpful.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      description: Please confirm each item before submitting your report.
+      options:
+        - label: I have tested this on the latest available version of Fortress Connected.
+          required: true
+        - label: I have tested this without client-side mods enabled.
+          required: true
+        - label: I have searched existing issues and confirmed this map issue has not already been reported.
+          required: true

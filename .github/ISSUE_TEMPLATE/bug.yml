@@ -1,0 +1,163 @@
+name: Report a bug
+description: Report a bug in Fortress Connected.
+title: "[BUG] "
+labels:
+  - Type - Bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report an issue with Fortress Connected.
+
+        Please provide accurate system information and clear reproduction steps. The game version is displayed on the main menu.
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      description: Which platform are you playing on?
+      options:
+        - Windows
+        - Linux (Native)
+        - Linux (Proton)
+    validations:
+      required: true
+
+  - type: input
+    id: game-version
+    attributes:
+      label: Game Version
+      description: Find the version on the Fortress Connected main menu and enter it exactly as displayed.
+      placeholder: Enter the version shown on the main menu
+    validations:
+      required: true
+
+  - type: input
+    id: operating-system
+    attributes:
+      label: Operating System
+      description: Provide the operating system name and its specific version or release. Please do not enter only "Windows" or "Linux".
+      placeholder: "e.g. Windows 11 24H2, Windows 10 22H2, Ubuntu 24.04 LTS, Linux Mint 22.2"
+    validations:
+      required: true
+
+  - type: input
+    id: proton-version
+    attributes:
+      label: Proton Version (Linux Proton only)
+      description: Only applies if you selected Linux (Proton). Leave this blank for Windows or Linux (Native), or if you do not know the Proton version.
+      placeholder: "e.g. GE-Proton10-32 (optional)"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: game-content
+    attributes:
+      label: Game / Content Environment
+      description: Select the game environment where the issue occurs. Choose based on where you were playing or using the content, not the original game an asset came from. For example, an issue on a TF2 map is a Team Fortress 2 issue even if that map uses HL2 assets.
+      multiple: false
+      options:
+        - Team Fortress 2
+        - Half-Life 2 (includes Episode One and Episode Two)
+        - "Entropy: Zero"
+        - "Entropy: Zero 2"
+        - Left 4 Dead 1/2
+        - "Half-Life 2: Deathmatch"
+    validations:
+      required: true
+
+  - type: input
+    id: map-file-name
+    attributes:
+      label: Affected Map / File Name
+      description: If applicable, provide the exact map or file name. For maps, include the filename and extension (for example, cp_example.bsp). Include a relative file path if known.
+      placeholder: "e.g. cp_example.bsp, materials/example/example.vmt"
+    validations:
+      required: false
+
+  - type: input
+    id: player-class
+    attributes:
+      label: Player Class (if applicable)
+      description: If the issue involves a player class, specify which class was being used.
+      placeholder: "e.g. Scout, Soldier, Pyro"
+    validations:
+      required: false
+
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU
+      description: Provide the exact model of your graphics card.
+      placeholder: "e.g. NVIDIA GeForce RTX 3080 Ti, Intel UHD Graphics 770"
+    validations:
+      required: true
+
+  - type: input
+    id: cpu
+    attributes:
+      label: CPU
+      description: Provide the exact model of your processor.
+      placeholder: "e.g. AMD Ryzen 7 7800X3D, Intel Core i7-12700K"
+    validations:
+      required: true
+
+  - type: input
+    id: ram
+    attributes:
+      label: RAM
+      description: How much system memory (RAM) is installed?
+      placeholder: "e.g. 16 GB, 32 GB DDR5"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue. Include what you were doing when it occurred and any details that may help us understand it.
+      placeholder: Describe the problem you encountered.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction-steps
+    attributes:
+      label: Steps to Reproduce
+      description: Provide clear, numbered steps so someone else can try to reproduce the issue. Include relevant map, class, and circumstances where applicable.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen instead?
+      placeholder: Describe what should have happened.
+    validations:
+      required: true
+
+  - type: upload
+    id: attachments
+    attributes:
+      label: Attachments
+      description: Add screenshots, videos, console output, or relevant log files if they help demonstrate the issue.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      description: Please confirm each item before submitting your report.
+      options:
+        - label: I have tested this on the latest available version of Fortress Connected.
+          required: true
+        - label: I have tested this without client-side mods enabled.
+          required: true
+        - label: I have searched existing issues and confirmed this issue has not already been reported.
+          required: true
