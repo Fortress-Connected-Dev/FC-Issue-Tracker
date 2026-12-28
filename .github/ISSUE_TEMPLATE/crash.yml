@@ -131,11 +131,40 @@ body:
     validations:
       required: true
 
+  - type: markdown
+    attributes:
+      value: |
+        **Finding your crash dump (Windows)**
+
+        Steam normally saves crash dump files in the following folder:
+
+        `C:\Program Files (x86)\Steam\dumps`
+
+        To open it:
+        1. Press **Windows key + R** to open the Run dialog.
+        2. Copy and paste the folder path above.
+        3. Press **Enter**.
+        4. In File Explorer, switch to **Details** view if needed.
+        5. Click the **Date modified** column heading to sort by date, with the newest files first.
+        6. Find the `.dmp` file that matches the date and time of your crash. You can use the **Date modified** column or the date and time included in the filename to identify it.
+
+        Crash dump filenames include the name of the application that crashed and the date and time. For example:
+
+        `crash_fc_tfsdk_win64.exe_20261227035125_1.dmp`
+
+        **Please attach the matching `.dmp` file below.** Do not attach the entire `dumps` folder.
+        
+        If you had multiple recent crashes within FC, please attach all of them. 
+
+        If Steam is installed somewhere other than the default location, look for the `dumps` folder inside your Steam installation directory.
+
+        These folder instructions are for Windows. If you're using Linux, attach any relevant crash dump or log files you can locate.
+
   - type: upload
     id: crash-logs
     attributes:
-      label: Crash Logs / Attachments
-      description: Attach crash logs, console output, minidumps, screenshots, or videos if available.
+      label: Crash Dump (.dmp) / Other Logs
+      description: Attach the crash dump that matches the time of the crash. You may also attach relevant console output, other logs, screenshots, or videos.
     validations:
       required: false
 
