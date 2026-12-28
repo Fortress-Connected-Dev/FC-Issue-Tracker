@@ -1,0 +1,49 @@
+name: Request a feature
+description: Suggest a new feature or improvement for Fortress Connected.
+title: "[FEATURE] "
+labels:
+  - Type - Feature Request
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to suggest a new feature or an improvement to an existing part of Fortress Connected.
+
+        For bugs or functionality that is not working as intended, use the appropriate bug report form instead.
+
+  - type: textarea
+    id: proposed-feature
+    attributes:
+      label: What would you like to see added or changed?
+      description: Describe the feature or improvement in enough detail for the team to understand what you are proposing and how you expect it to work.
+      placeholder: Describe the feature or change you have in mind.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason-for-change
+    attributes:
+      label: Why do you think this should be added or changed? (optional)
+      description: Explain what problem or limitation this would address, who it would help, or why you think it would improve Fortress Connected.
+      placeholder: Explain why you think this change would be useful.
+    validations:
+      required: false
+
+  - type: textarea
+    id: examples-mockups
+    attributes:
+      label: Examples, expected benefits, or mockups (optional)
+      description: |
+        Share examples, links, or additional details that help illustrate your idea. You can also attach mockups, screenshots, diagrams, or other files directly in this field by dragging and dropping them or pasting an image.
+      placeholder: Add examples, links, or any other supporting context.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      description: Please confirm that you have checked for an existing request before submitting.
+      options:
+        - label: I have searched existing issues and discussions to make sure this feature has not already been requested.
+          required: true

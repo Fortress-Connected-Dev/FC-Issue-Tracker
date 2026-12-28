@@ -1,13 +1,17 @@
 # Fortress Connected - Issue Tracker
-This repository is for reporting bugs and other similar issues within Fortress Connected.
-Reporting a bug will require a GitHub account.
+This repository is for reporting bugs, submitting feature requests, and reporting other issues related to Fortress Connected.
 
-## Submitting a bug report
-You can report bugs by [**creating an issue**](../../issues/new). Please make sure the issue you're reporting:
+Reporting a bug requires a GitHub account.
+
+## Submitting an issue
+You can report bugs and feature requests by [**creating an issue**](../../issues/new). 
+
+Please make sure that for bugs, the issue you're reporting:
 - Happens on the latest version of the game
-- Happens without client-side mods enabled
-- Has not yet been reported. Please check for duplicates before submitting. 
+- Occurs without any client-side mods enabled
 
-Please also make sure that your bug report has a brief, precise title about the bug, along with a detailed description of the issue.
+For all bug reports and feature requests, please check that a similar submission hasn't already been made. 
 
-This repository is only for the Steam version of Fortress Connected. Reports for older sourcemod builds of Fortress Connected will not be accepted here. 
+Make sure that your report/feature request has a brief, precise title, along with a detailed description. Also make sure to fill out all applicable sections. Thank you for helping us help you help us all.
+
+This repository is only for the Steam version of Fortress Connected. Reports for older sourcemod builds of Fortress Connected will not be accepted here.
