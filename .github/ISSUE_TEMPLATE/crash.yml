@@ -158,7 +158,33 @@ body:
 
         If Steam is installed somewhere other than the default location, look for the `dumps` folder inside your Steam installation directory.
 
-        These folder instructions are for Windows. If you're using Linux, attach any relevant crash dump or log files you can locate.
+        **Finding your crash dump (Linux - Native and Proton)**
+
+        Steam's Linux crash dumps are commonly saved in the following folder:
+
+        `/tmp/dumps/`
+
+        To open it:
+        1. Open your file manager.
+        2. Press **Ctrl + L** to focus the location bar.
+        3. Enter `/tmp/dumps/` and press **Enter**.
+        4. Sort the files by **Date Modified**, with the newest files first.
+        5. Find the `.dmp` file that matches the date and time of your crash.
+
+        Linux crash dump filenames generally look like this:
+
+        `crash_20261227035125_1.dmp`
+
+        Unlike Windows, the filename may not include the name of the application that crashed. Use the timestamp in the filename and the **Date Modified** column to identify the correct dump.
+
+        **Please attach the matching `.dmp` file below.** If you had multiple recent crashes within FC, please attach all matching dumps.
+
+        The `/tmp` directory is temporary and may be cleared when your system restarts, so look for the dump as soon as possible after the crash.
+
+        **If you cannot find a `.dmp` file:**
+        - Attach your Steam Linux console log if available. Steam's logs are usually in `~/.steam/steam/logs/` or `~/.local/share/Steam/logs/`; look for `console-linux.txt`.
+        - If your Linux distribution uses systemd-coredump, open a terminal and run `coredumpctl list`. If you see an entry matching the time of the crash and Fortress Connected, include the relevant entry or command output with your report. You do not need to extract or upload the full system core dump.
+        - Attach any other relevant crash logs or console output you can find.
 
   - type: upload
     id: crash-logs
